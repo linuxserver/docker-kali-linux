@@ -109,6 +109,7 @@ init_diagram: |
   "kali-linux:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "29.03.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
   - {date: "28.12.25:", desc: "Add Wayland init logic."}
   - {date: "19.06.25:", desc: "Rebase to Selkies baseimage."}
